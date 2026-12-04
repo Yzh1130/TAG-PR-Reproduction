@@ -123,3 +123,7 @@ If you find this project useful for your research, please consider citing our pa
 ## 📄 License
 
 This project is released under the [MIT License](LICENSE).
+
+## Supplementary Material / 补充材料
+
+《计算机科学》论文的[补充材料](supplementary/)与 [PDF 阅读版](supplementary/TAG-PR_supplementary.pdf)。
